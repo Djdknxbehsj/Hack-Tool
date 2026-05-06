@@ -41,7 +41,7 @@ class MenuHandler:
     
     def display(self):
         print(Fore.RED + "\n" + "═" * 50)
-        print(Fore.YELLOW + "  HACK TOOL v5.0 - PROFESSIONAL EDITION")
+        print(Fore.YELLOW + "  ТГК: @BHUR159")
         print(Fore.RED + "═" * 50)
         
         categories = {
