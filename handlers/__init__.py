@@ -1,0 +1,1 @@
+from handlers.menu import MenuHandler

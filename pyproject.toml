@@ -1,0 +1,20 @@
+[project]
+name = "hacktool"
+version = "5.0.0"
+description = "Professional Cybersecurity Toolkit"
+requires-python = ">=3.10"
+dependencies = [
+    "faker>=18.0.0",
+    "colorama>=0.4.6",
+    "pystyle>=1.6.0",
+    "requests>=2.31.0",
+    "aiohttp>=3.9.0",
+    "beautifulsoup4>=4.12.0",
+]
+
+[project.scripts]
+hacktool = "cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
